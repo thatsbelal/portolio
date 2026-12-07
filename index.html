@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belal Mohamed Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, premium: a private operator's record shown to brand owners
+   IDEA a trading terminal at night: dark glass, figures that glow only where they matter
+   PICTURE before → after dumbbells per brand in an indigo field, then one bar ledger per case
+   COLOUR near-black blue ground, white ink, electric blue for marks, violet for the figure that matters
+   TYPE Sora display + Inter text
+   LAYOUT laptop: finding + figures left, indigo panel right; then an index of cases; phone: stacked */
+:root{color-scheme:dark;--bg:#07070d;--panel:#0f0f1a;--panel2:#141426;--line:#23233d;--ink:#f3f3fa;--mute:#9b9bb8;--blue:#5b7cff;--violet:#9d84ff;--lilac:#cfc4ff;--field:#15123a;--off:#33334f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.2vw,40px)}
+h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-family:Sora,sans-serif;font-weight:600;font-size:17px}
+.brand span{font-family:Inter,sans-serif;font-weight:400;color:var(--mute);font-size:15px}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font-size:15px}
+.nav a{text-decoration:none;color:var(--mute);padding:10px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--ink);outline:none}
+.nav a.pill{color:#fff;background:#5b4dff;padding:10px 16px;border-radius:999px;font-weight:600}
+.nav a.pill:hover,.nav a.pill:focus-visible{background:#6f63ff}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5;background:rgba(7,7,13,.92);backdrop-filter:blur(8px)}}
+</style>
+<header class="band top" style="padding-block:12px">
+  <div class="brand">Belal Mohamed <span>· Marketing systems &amp; performance</span></div>
+  <nav class="nav" aria-label="Sections"><a href="#days">Best days</a><a href="#work">Selected work</a><a href="#method">How I count</a><a href="#services">Services</a><a class="pill" href="https://www.instagram.com/thatsbelal/">Message me</a></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.hero h1{font-size:clamp(34px,4.6vw,56px)}
+.hero h1 em{font-style:normal;color:var(--violet)}
+.lede{font-size:17px;margin-top:20px;color:#d6d6e6}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
+.kpi b{display:block;font-family:Sora,sans-serif;font-size:clamp(22px,2.1vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpi b.c{color:var(--violet)}
+.kpi small{display:block;font-size:13px;color:var(--mute);line-height:1.4;margin-top:6px}
+.field{background:var(--field);border:1px solid #2a2563;border-radius:20px;padding:clamp(18px,2.6vw,30px)}
+.field p.s{font-size:14px;color:#b3acee;margin:4px 0 0}
+.db{display:grid;gap:18px;margin-top:20px}
+.dbrow .lab{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:14px;margin-bottom:6px}
+.dbrow .lab strong{font-weight:600}
+.dbrow .lab span{color:#b3acee}
+.trk{position:relative;height:26px}
+.trk::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed #3b3580}
+.seg{position:absolute;top:50%;height:6px;transform:translateY(-50%);background:linear-gradient(90deg,var(--blue),var(--violet));border-radius:3px;z-index:1;transition:width .9s ease}
+.dot{position:absolute;top:50%;border-radius:50%;transform:translate(-50%,-50%);z-index:2}
+.dot.a{width:12px;height:12px;background:var(--field);border:2px solid #8d87c9}
+.dot.b{width:16px;height:16px;background:var(--violet);box-shadow:0 0 0 4px rgba(157,132,255,.22)}
+.vals{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin-top:4px;color:#b3acee;font-variant-numeric:tabular-nums}
+.vals .to{color:#fff;font-weight:600}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:#8d87c9;border-top:1px solid #2a2563;padding-top:6px;margin-top:16px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>About <em>10×</em> revenue for every pound of ad spend, measured in the store, not in the ads dashboard</h1>
+      <p class="lede">I'm Belal Mohamed. I design the marketing systems behind e-commerce brands, mostly in fashion: offer, creative, paid acquisition and the store itself. Below is a selection of brands I've worked with, each chosen for a different problem it solved.</p>
+      <div class="kpis">
+        <div class="kpi"><b class="c">10.4×</b><small>store sales for every pound of ad spend, across the work below</small></div>
+        <div class="kpi"><b>EGP 11.6M</b><small>in store sales, on EGP 1.1M of ad spend</small></div>
+      </div>
+    </div>
+    <div class="field" aria-labelledby="dbh">
+      <h3 id="dbh">Monthly sales, before and after</h3>
+      <p class="s">Shopify sales, or the order log for the DM-only brand. EGP per month.</p>
+      <div class="db" id="db"></div>
+      <div class="axis"><span>0</span><span>500K</span><span>1M</span><span>1.5M</span><span>2M</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px;margin-top:24px}
+.day{position:relative;overflow:hidden;background:linear-gradient(160deg,#1a1650,#0f0f1a 70%);border:1px solid #2f2a6b;border-radius:16px;padding:18px}
+.day .shot{display:block;width:calc(100% + 36px);margin:-18px -18px 14px;padding:0;border:0;border-bottom:1px solid #2f2a6b;background:#000;cursor:zoom-in}
+.day .shot img{display:block;width:100%;height:auto;aspect-ratio:900/648;object-fit:contain;object-position:top}
+.day .shot:focus-visible{outline:2px solid var(--violet);outline-offset:-2px}
+.day .amt{font-family:Sora,sans-serif;font-size:clamp(28px,3vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.05;white-space:nowrap}
+.day .amt small{font-size:15px;font-weight:600;color:var(--lilac);margin-right:4px}
+.day .w{font-size:14px;color:#d2d2e2;margin-top:4px}
+.day .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.day .meta span{font-size:13px;font-weight:600;background:#0b0b14;border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.day .meta span.k{color:#fff;background:#3b2fb8;border-color:#5b4dff}
+.day .who{font-size:13px;color:var(--mute);margin-top:12px}
+.day .sp{height:6px;border-radius:3px;background:#0b0b14;margin-top:14px;overflow:hidden}
+.day .sp i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--violet))}
+</style>
+<section class="band" id="days" style="padding-top:0">
+  <div class="wrap">
+    <h2>Best single days</h2>
+    <p class="mute" style="margin-top:12px">Store sales in a single day, straight from Shopify, against that day's Meta ad spend. Tap a screenshot to enlarge it.</p>
+    <div class="days" id="dayg"></div>
+  </div>
+</section>
+
+<style>
+.idx{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:12px;margin-top:24px}
+.idx a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;transition:border-color .2s}
+.idx a:hover,.idx a:focus-visible{border-color:var(--violet);outline:none}
+.idx .t{font-size:13px;color:var(--lilac)}
+.idx b{display:block;font-family:Sora,sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em;margin:6px 0 2px;white-space:nowrap}
+.idx span.d{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="work" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="mute" style="margin-top:12px">A sample of the brands I've worked with, not the full list. Brands are described by category; dashboards are available on a call.</p>
+    <div class="idx">
+      <a href="#scale"><span class="t">Scaling without losing efficiency</span><b>4× monthly sales</b><span class="d">Menswear &amp; denim · ad cost back under 8%</span></a>
+      <a href="#rebuild"><span class="t">Building a paid channel</span><b>139K → 817K</b><span class="d">Womenswear · monthly sales in four months of ads</span></a>
+      <a href="#relaunch"><span class="t">Launching a new brand</span><b>EGP 977K</b><span class="d">Fashion · first 27 days</span></a>
+      <a href="#restructure"><span class="t">Store redesign + ads restructure</span><b>17.9× ROAS</b><span class="d">Shoe store · orders 43 → 82 month on month</span></a>
+      <a href="#takeover"><span class="t">Taking over a growing account</span><b>+56% sales</b><span class="d">Electronics · first month, return held at 5.6×</span></a>
+      <a href="#delivered"><span class="t">Stock clearance</span><b>25.6% net profit</b><span class="d">Womenswear · after every courier return</span></a>
+      <a href="#profit"><span class="t">International shipping, sold in DMs</span><b>12.4× return</b><span class="d">Streetwear · 14 shipments, profit costed on each</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.case{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,40px);margin-top:clamp(20px,3vw,32px)}
+.chead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:end;margin-bottom:28px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--lilac);background:#1d1a45;border:1px solid #2f2a6b;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.facts div{background:var(--panel2);border-radius:12px;padding:10px 12px}
+.facts b{display:block;font-family:Sora,sans-serif;font-size:clamp(20px,2vw,26px);font-weight:700;letter-spacing:-.02em;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.facts small{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.cbody{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:start}
+.lrow{display:grid;grid-template-columns:5.6em minmax(0,1fr) 4.8em 4.6em 4.2em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lrow.h{font-size:13px;color:var(--mute);border-bottom:1px solid #3a3a5c;padding-top:0}
+.lrow .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lrow .bar{height:16px;background:var(--blue);border-radius:3px}
+.lrow.hl .bar{background:var(--violet)}
+.lrow .bar.off{background:repeating-linear-gradient(135deg,var(--off) 0 4px,transparent 4px 8px);border:1px solid var(--off)}
+.lrow .bar.pre{background:#3b3b5e}
+.lrow.hl .r.x{color:var(--violet);font-weight:700}
+.lrow .m{font-weight:600}
+.lrow .m small{display:block;font-weight:400;font-size:13px;color:var(--mute);line-height:1.2}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 16px 18px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.steps li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--violet)}
+.steps li:last-child{border-bottom:0;margin-bottom:0}
+.steps b{display:block;font-weight:600;margin-bottom:2px}
+.steps p{font-size:15px;margin:0;color:#d2d2e2}
+.chip{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip span{font-size:13px;font-weight:600;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.chip span.k{color:#fff;background:#3b2fb8;border-color:#5b4dff}
+.src{font-size:13px;color:var(--mute);margin-top:12px}
+.ads{margin-top:28px}
+.ads h3{font-size:17px;margin-bottom:4px}
+.ads>p{font-size:13px;color:var(--mute);margin:0 0 10px}
+.scroll{overflow-x:auto}
+.mt{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.mt th{font-weight:500;font-size:13px;color:var(--mute);text-align:right;padding:6px 8px;border-bottom:1px solid #3a3a5c;white-space:nowrap}
+.mt td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.mt th:first-child,.mt td:first-child{text-align:left;padding-left:0}
+.mt tr.hl td{font-weight:600}
+.mt tr.off td{color:var(--mute)}
+.mt td.k{color:var(--violet);font-weight:700}
+.rec{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
+.rech{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin-bottom:12px}
+.rech h3{font-size:17px}
+.rech p{font-size:13px;color:var(--mute);margin:2px 0 0}
+.rb{display:flex;gap:8px}
+.rb button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--panel2);color:var(--ink);font:600 17px/1 Inter,sans-serif;cursor:pointer}
+.rb button:hover,.rb button:focus-visible{border-color:var(--violet);outline:none}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:#3a3a5c transparent}
+.strip figure{flex:0 0 clamp(230px,30%,330px);scroll-snap-align:start;margin:0}
+.strip .sh{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000;cursor:zoom-in}
+.strip .sh:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:900/640;object-fit:cover;object-position:top}
+.strip img.w{object-fit:contain;background:#fff}
+.strip figcaption{font-size:13px;margin-top:6px;line-height:1.35;color:var(--mute)}
+.strip figcaption b{font-weight:600;color:var(--ink)}
+.cat{font-size:14px;color:var(--mute);margin:10px 0 0}
+.notes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.notes li{background:var(--panel2);border-radius:12px;padding:14px 16px}
+.notes b{display:block;font-weight:600;margin-bottom:4px}
+.notes p{font-size:15px;margin:0;color:#d2d2e2}
+.more{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+.more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:var(--lilac)}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";font-size:18px}
+.more[open] summary::after{content:"–"}
+.morein{padding-top:10px}
+@media(max-width:860px){.notes{grid-template-columns:minmax(0,1fr)}}
+.web{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
+.ba{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ba figure{margin:0}
+.ba .bl{display:inline-block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:6px}
+.ba .bl.a{color:var(--lilac)}
+.ba .sh{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
+.ba .sh:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.ba img{display:block;width:100%;height:auto;aspect-ratio:780/1300;object-fit:cover;object-position:top}
+.chg{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.chg li{font-size:15px;color:#d2d2e2;padding-left:16px;position:relative}
+.chg li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--violet)}
+.chg b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.ba{grid-template-columns:repeat(2,minmax(0,1fr))}.chg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.chead,.cbody{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{grid-template-columns:3.6em minmax(0,1fr) 4em 3.9em 3.4em;gap:6px;font-size:13px}.lrow .m small{display:none}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+
+    <article class="case" id="scale">
+      <div class="chead">
+        <div>
+          <span class="tag">Scaling without losing efficiency</span>
+          <h2>Monthly sales grew 4× in six months, with ad cost back under 8% of revenue</h2>
+          <p class="cat">Menswear &amp; denim brand</p>
+        </div>
+        <div class="facts"><div><b>480K → 1.9M</b><small>EGP monthly sales, Jun → Nov</small></div><div><b>10.6×</b><small>store sales ÷ ad spend, Jul–Dec</small></div></div>
+      </div>
+      <ul class="notes"><li><b>Scaled the budget first</b><p>Spend went up 2.7× from July to September. Sales followed, with some efficiency lost on the way.</p></li><li><b>Reset efficiency in October</b><p>Click-through doubled and cost per purchase dropped while volume kept growing.</p></li><li><b>Held through Black Friday</b><p>The most expensive auction of the year, and sales still came in at about 12.7× spend.</p></li></ul>
+      <div class="rec">
+        <div class="rech"><div><h3>Shopify screenshots</h3><p>One per month, plus the 1 July – 6 December total. Tap any screenshot to enlarge.</p></div><div class="rb"><button type="button" data-s="dum" data-d="-1" aria-label="Previous screenshots">←</button><button type="button" data-s="dum" data-d="1" aria-label="Next screenshots">→</button></div></div>
+        <div class="strip" id="s-dum" tabindex="0" aria-label="Screenshots"></div>
+      </div>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="ldum"></div>
+          <p class="src">Store sales from Shopify, spend from Meta Ads Manager. October and November are Shopify's rounded figures (1.2M, 1.9M).</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>Account level, default attribution, EGP. Purchase value is what Meta credits to ads; the figures above use store sales instead.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Month</th><th>Spend</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th><th>Cost / purchase</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr><td>Jun</td><td>38,709</td><td>374</td><td>378,068</td><td>9.8×</td><td>104</td><td>105</td><td>3.56%</td></tr>
+<tr><td>Jul</td><td>61,098</td><td>477</td><td>515,849</td><td>8.4×</td><td>128</td><td>103</td><td>3.25%</td></tr>
+<tr><td>Aug</td><td>71,166</td><td>567</td><td>613,727</td><td>8.6×</td><td>126</td><td>88</td><td>2.81%</td></tr>
+<tr><td>Sep</td><td>104,984</td><td>893</td><td>887,608</td><td>8.5×</td><td>118</td><td>95</td><td>4.04%</td></tr>
+<tr class="hl"><td>Oct</td><td>88,129</td><td>897</td><td>1,127,177</td><td class="k">12.8×</td><td>98</td><td>90</td><td>5.85%</td></tr>
+<tr class="hl"><td>Nov</td><td>150,059</td><td>1,376</td><td>1,724,232</td><td class="k">11.5×</td><td>109</td><td>125</td><td>5.60%</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="rebuild">
+      <div class="chead">
+        <div>
+          <span class="tag">Building a paid channel</span>
+          <h2>From EGP 139K to 817K a month, and a pause that proved the ads did it</h2>
+          <p class="cat">Womenswear brand</p>
+        </div>
+        <div class="facts"><div><b>5.9×</b><small>monthly sales, Mar → Jul</small></div><div><b>3M</b><small>EGP store sales, Jun → Nov</small></div></div>
+      </div>
+      <ul class="notes"><li><b>Built the account from zero</b><p>In the first month, return rose every week while spend doubled.</p></li><li><b>Ads off in May</b><p>Daily sales slid to about EGP 1–3K by the end of the month.</p></li><li><b>Restarted and scaled</b><p>Within two weeks daily sales were back above EGP 20K, then July hit 817K.</p></li></ul>
+      <div class="rec">
+        <div class="rech"><div><h3>Shopify screenshots</h3><p>One per month, plus the June to November total. Tap any screenshot to enlarge.</p></div><div class="rb"><button type="button" data-s="rune" data-d="-1" aria-label="Previous screenshots">←</button><button type="button" data-s="rune" data-d="1" aria-label="Next screenshots">→</button></div></div>
+        <div class="strip" id="s-rune" tabindex="0" aria-label="Screenshots"></div>
+      </div>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lrune"></div>
+          <p class="src">Store sales from Shopify, spend from Meta Ads Manager. March ran almost no ads (EGP 1.7K).</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>Account level, default attribution, EGP. Purchase value is what Meta credits to ads; the figures above use store sales instead.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Month</th><th>Spend</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th><th>Cost / purchase</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr><td>Mar</td><td>1,693</td><td>4</td><td>3,140</td><td>1.9×</td><td>423</td><td>156</td><td>4.30%</td></tr>
+<tr class="hl"><td>Apr</td><td>14,455</td><td>87</td><td>116,380</td><td class="k">8.1×</td><td>166</td><td>111</td><td>5.06%</td></tr>
+<tr class="off"><td>May</td><td colspan="7" style="text-align:left">ads paused all month</td></tr>
+<tr class="hl"><td>Jun</td><td>32,601</td><td>366</td><td>352,105</td><td class="k">10.8×</td><td>89</td><td>115</td><td>6.84%</td></tr>
+<tr class="hl"><td>Jul</td><td>85,428</td><td>612</td><td>734,050</td><td class="k">8.6×</td><td>140</td><td>151</td><td>5.33%</td></tr>
+<tr><td>Aug</td><td>84,222</td><td>516</td><td>562,745</td><td>6.7×</td><td>163</td><td>151</td><td>5.06%</td></tr>
+<tr><td>Sep</td><td>49,506</td><td>326</td><td>351,522</td><td>7.1×</td><td>152</td><td>145</td><td>5.34%</td></tr>
+<tr><td>Oct</td><td>10,504</td><td>46</td><td>39,711</td><td>3.8×</td><td>228</td><td>116</td><td>4.42%</td></tr>
+<tr><td>Nov</td><td>22,012</td><td>117</td><td>187,632</td><td>8.5×</td><td>188</td><td>194</td><td>5.43%</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="relaunch">
+      <div class="chead">
+        <div>
+          <span class="tag">Launching a new brand</span>
+          <h2>A newly launched brand sold EGP 977K in its first 27 days</h2>
+          <p class="cat">Fashion brand</p>
+        </div>
+        <div class="facts"><div><b>977K</b><small>EGP store sales, launch month</small></div><div><b>10.3×</b><small>store sales ÷ ad spend</small></div></div>
+      </div>
+      <ul class="notes"><li><b>Launch</b><p>The store went live around 5 October. September: zero sales.</p></li><li><b>Launch week</b><p>113 purchases at EGP 84 each.</p></li><li><b>The month</b><p>699 orders, with ads costing under 10% of sales.</p></li></ul>
+      <div class="rec">
+        <div class="rech"><div><h3>Shopify screenshots</h3><p>The month before launch, and the launch month. Tap any screenshot to enlarge.</p></div><div class="rb"><button type="button" data-s="teen" data-d="-1" aria-label="Previous screenshots">←</button><button type="button" data-s="teen" data-d="1" aria-label="Next screenshots">→</button></div></div>
+        <div class="strip" id="s-teen" tabindex="0" aria-label="Screenshots"></div>
+      </div>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lteen"></div>
+          <p class="src">Bars: weekly sales credited to Meta ads. The store went live around 5 October.</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>Account level, default attribution, EGP. CPM was not broken out by week.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Period</th><th>Spend</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th><th>Cost / purchase</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr class="hl"><td>Oct 5–11</td><td>9,462</td><td>113</td><td>153,912</td><td class="k">16.3×</td><td>84</td><td>—</td><td>6.83%</td></tr>
+<tr><td>Oct 12–18</td><td>19,906</td><td>144</td><td>207,495</td><td>10.4×</td><td>138</td><td>—</td><td>6.59%</td></tr>
+<tr><td>Oct 19–25</td><td>36,939</td><td>174</td><td>249,028</td><td>6.7×</td><td>212</td><td>—</td><td>5.89%</td></tr>
+<tr><td>Oct 26 – Nov 1</td><td>32,875</td><td>146</td><td>201,505</td><td>6.1×</td><td>225</td><td>—</td><td>6.19%</td></tr>
+<tr class="hl"><td>October total</td><td>95,267</td><td>563</td><td>795,784</td><td class="k">8.4×</td><td>169</td><td>111</td><td>6.27%</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="restructure">
+      <div class="chead">
+        <div>
+          <span class="tag">Store redesign + ads restructure</span>
+          <h2>Redesigned the store and rebuilt the ads in the same week, then ran 17.9× on five times the daily spend</h2>
+          <p class="cat">Shoe store</p>
+        </div>
+        <div class="facts"><div><b>17.9×</b><small>Meta ROAS, 21–30 Nov</small></div><div><b>43 → 82</b><small>orders, month 1 → month 2</small></div></div>
+      </div>
+      <ul class="notes"><li><b>Redesigned the store, 18 Nov</b><p>Rebuilt it around the cash-on-delivery buyer's real fear: "Check first. Pay after."</p></li><li><b>Rebuilt the ads, 21 Nov</b><p>One campaign tests new ads; a second scales only the winners.</p></li><li><b>The result</b><p>Purchases per day up 6.5×, cost per purchase down 20%, and orders 43 → 82 month on month.</p></li></ul>
+      <div class="web">
+        <div class="rech"><div><h3>Store redesign: before and after</h3><p>Mobile screenshots of the original theme and the redesign. Tap any screenshot to enlarge.</p></div></div>
+        <div class="ba">
+          <figure><span class="bl">Home · before</span><button class="sh" type="button" data-s="web" data-i="0" aria-label="Enlarge home page before"><img src="shots/web-old-home.jpg" alt="Home page before the redesign" loading="lazy" width="780" height="2200"></button></figure>
+          <figure><span class="bl a">Home · after</span><button class="sh" type="button" data-s="web" data-i="1" aria-label="Enlarge home page after"><img src="shots/web-new-home.jpg" alt="Home page after the redesign" loading="lazy" width="780" height="2200"></button></figure>
+          <figure><span class="bl">Product page · before</span><button class="sh" type="button" data-s="web" data-i="2" aria-label="Enlarge product page before"><img src="shots/web-old-pdp.jpg" alt="Product page before the redesign" loading="lazy" width="780" height="1520"></button></figure>
+          <figure><span class="bl a">Product page · after</span><button class="sh" type="button" data-s="web" data-i="3" aria-label="Enlarge product page after"><img src="shots/web-new-pdp.jpg" alt="Product page after the redesign" loading="lazy" width="780" height="1520"></button></figure>
+        </div>
+        <ul class="chg">
+          <li><b>A headline that answers the fear.</b> "Check first. Pay after." replaced a logo banner, with one clear button.</li>
+          <li><b>Trust before the products.</b> Cash on delivery, inspect before you pay, delivery across Egypt and a 48-hour size exchange.</li>
+          <li><b>Shop by model.</b> Buyers arrive from an ad for one sneaker; the store now lets them go straight to it.</li>
+          <li><b>A product page that closes.</b> A sizing warning in plain sight, a low-stock signal, delivery and exchange terms next to the button, and quick-add best sellers below.</li>
+        </ul>
+        <p class="src">The redesign went live on 18 November and the ads were rebuilt on 21 November, so the jump that followed reflects both.</p>
+      </div>
+      <div class="rec">
+        <div class="rech"><div><h3>Shopify and Ads Manager screenshots</h3><p>Ads Manager crops hide the account and product names; totals include every campaign. Tap any screenshot to enlarge.</p></div><div class="rb"><button type="button" data-s="rocket" data-d="-1" aria-label="Previous screenshots">←</button><button type="button" data-s="rocket" data-d="1" aria-label="Next screenshots">→</button></div></div>
+        <div class="strip" id="s-rocket" tabindex="0" aria-label="Screenshots"></div>
+      </div>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lrocket"></div>
+          <p class="src">Per-day averages from Meta Ads Manager. 1–20 November is the November total minus 21–30 November.</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>From the Ads Manager screenshots below, EGP. CTR was not in the view.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Period / campaign</th><th>Spend</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th><th>Cost / purchase</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr class="off"><td>1–20 Nov (all campaigns)</td><td>2,221</td><td>17</td><td>29,885</td><td>13.5×</td><td>131</td><td>—</td><td>—</td></tr>
+<tr class="hl"><td>21–30 Nov (all campaigns)</td><td>5,771</td><td>55</td><td>103,391</td><td class="k">17.9×</td><td>105</td><td>—</td><td>—</td></tr>
+<tr><td>· Winners, CBO</td><td>5,108</td><td>55</td><td>103,391</td><td>20.2×</td><td>93</td><td>62</td><td>—</td></tr>
+<tr><td>· Testing, ABO</td><td>663</td><td>0</td><td>0</td><td>—</td><td>—</td><td>130</td><td>—</td></tr>
+<tr><td>November total</td><td>7,992</td><td>72</td><td>133,276</td><td>16.7×</td><td>111</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="takeover">
+      <div class="chead">
+        <div>
+          <span class="tag">Taking over a growing account</span>
+          <h2>Took over a growing account: sales up 56% in month one, with return held</h2>
+          <p class="cat">Electronics brand, high-ticket</p>
+        </div>
+        <div class="facts"><div><b>+56%</b><small>store sales in my first month</small></div><div><b>5.6×</b><small>Meta ROAS held on 67% more spend</small></div></div>
+      </div>
+      <ul class="notes"><li><b>The risk</b><p>The account was already growing. A takeover can easily reset what works.</p></li><li><b>Scaled without breaking it</b><p>More budget, the same return, and a lower cost per purchase.</p></li><li><b>Next month</b><p>Click-through doubled with new creative.</p></li></ul>
+      <div class="rec">
+        <div class="rech"><div><h3>Shopify screenshots</h3><p>The month before, and my first month. Tap any screenshot to enlarge.</p></div><div class="rb"><button type="button" data-s="kie" data-d="-1" aria-label="Previous screenshots">←</button><button type="button" data-s="kie" data-d="1" aria-label="Next screenshots">→</button></div></div>
+        <div class="strip" id="s-kie" tabindex="0" aria-label="Screenshots"></div>
+      </div>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lkie"></div>
+          <p class="src">Store sales from Shopify, spend from Meta Ads Manager. September is the month before I took over.</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>Account level, default attribution, EGP. Purchase value is what Meta credits to ads; the figures above use store sales instead.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Month</th><th>Spend</th><th>Purchases</th><th>Purchase value</th><th>ROAS</th><th>Cost / purchase</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr class="off"><td>Sep (before)</td><td>65,661</td><td>74</td><td>368,379</td><td>5.6×</td><td>887</td><td>81</td><td>4.11%</td></tr>
+<tr class="hl"><td>Oct</td><td>109,818</td><td>134</td><td>613,443</td><td class="k">5.6×</td><td>820</td><td>75</td><td>3.68%</td></tr>
+<tr class="hl"><td>Nov</td><td>75,512</td><td>95</td><td>466,964</td><td class="k">6.2×</td><td>795</td><td>101</td><td>7.49%</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="delivered">
+      <div class="chead">
+        <div>
+          <span class="tag">Stock clearance, judged on cash collected</span>
+          <h2>Cleared stock before the new season and made 25.6% net profit after every courier return</h2>
+          <p class="cat">Womenswear brand</p>
+        </div>
+        <div class="facts"><div><b>25.6%</b><small>net profit on cash collected</small></div><div><b>3.7×</b><small>true return after returns (Meta said 5.8×)</small></div></div>
+      </div>
+      <ul class="notes"><li><b>The brief</b><p>Sell the remaining stock in one month, without selling below cost.</p></li><li><b>The system</b><p>SKU economics, competitor pricing, a creative audit, store fixes and a 23-day plan.</p></li><li><b>Why it matters</b><p>In cash-on-delivery fashion, returns decide whether a month made money. This one did.</p></li></ul>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lmod"></div>
+          <p class="src">September from Meta Ads Manager and the courier's settlement. 37% of what Meta reported never became collected cash.</p>
+          <div id="lmodm" style="margin-top:22px"></div>
+          <p class="src">Meta-tracked revenue by month. Pixel tracking started in April 2026.</p>
+      <div class="ads">
+        <h3>Meta Ads Manager figures</h3>
+        <p>Account level, as Meta reported them, EGP. Revenue = spend × reported ROAS.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Month</th><th>Spend</th><th>Purchases</th><th>Revenue</th><th>ROAS</th><th>Cost / purchase</th></tr></thead><tbody>
+<tr><td>Apr</td><td>11,098</td><td>118</td><td>148,824</td><td>13.4×</td><td>94</td></tr>
+<tr class="off"><td>May</td><td>540</td><td>6</td><td>6,291</td><td>11.7×</td><td>90</td></tr>
+<tr><td>Jun</td><td>14,376</td><td>90</td><td>107,101</td><td>7.4×</td><td>160</td></tr>
+<tr><td>Jul</td><td>15,696</td><td>78</td><td>96,530</td><td>6.1×</td><td>201</td></tr>
+<tr><td>Aug</td><td>26,527</td><td>153</td><td>170,569</td><td>6.4×</td><td>173</td></tr>
+<tr class="hl"><td>Sep</td><td>39,637</td><td>246</td><td>230,291</td><td class="k">5.8×</td><td>161</td></tr>
+<tr class="hl"><td>Sep, courier-verified</td><td>39,637</td><td>—</td><td>145,784</td><td class="k">3.7×</td><td>—</td></tr>
+</tbody></table></div>
+      </div>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="profit">
+      <div class="chead">
+        <div>
+          <span class="tag">International shipping, sold in DMs</span>
+          <h2>EGP 1.05M over 14 shipments at 12.4× return, with profit costed on every one</h2>
+          <p class="cat">International-shipping streetwear brand</p>
+        </div>
+        <div class="facts"><div><b>12.4×</b><small>revenue ÷ ad spend</small></div><div><b>27%</b><small>net margin on fully costed shipments</small></div></div>
+      </div>
+      <ul class="notes"><li><b>The model</b><p>Orders close in Instagram DMs with a 50% deposit, then ship internationally in 3–4 weeks.</p></li><li><b>Best window</b><p>About EGP 6K of ads brought EGP 119,400 in two weeks (19.8×).</p></li><li><b>Held under break-even</b><p>Cost per order about EGP 620 against a break-even of about 1,390.</p></li></ul>
+      <details class="more"><summary>See the full numbers</summary>
+        <div class="morein">
+          <div id="lcur"></div>
+          <p class="src">Revenue and ad spend from the brand's shipment log. Net profit = revenue − product cost − international freight − local delivery − ads, before my fee. * Freight for S13–S14 not fully billed yet, so their margins read high. Hatched: organic only, no ads.</p>
+      <div class="ads">
+        <h3>Ad reporting by period</h3>
+        <p>Spend from the Meta ad account and my monthly reports; revenue from the brand's order log, since orders close in DMs. EGP.</p>
+        <div class="scroll"><table class="mt"><thead><tr><th>Period</th><th>Spend</th><th>Orders</th><th>Revenue</th><th>ROAS</th><th>Cost / order</th><th>CPM</th><th>CTR</th></tr></thead><tbody>
+<tr class="hl"><td>19 Apr – 2 May 2026</td><td>~6,000</td><td>31</td><td>119,400</td><td class="k">19.8×</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>May 2026</td><td>27,366</td><td>—</td><td>206,000</td><td>7.5×</td><td>582</td><td>105.5</td><td>5.31%</td></tr>
+<tr><td>Nov 2026</td><td>~11,190</td><td>18</td><td>~80,000</td><td>~7×</td><td>~620</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+        <p class="src">Best-window spend is derived from revenue ÷ ROAS. May excludes the last two orders of the month. November: about 410 chats became 18 orders, with ads off 14 of 30 days.</p>
+      </div>
+        </div>
+      </details>
+    </article>
+
+  </div>
+</section>
+
+<style>
+.mgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,56px)}
+.mlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mlist div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mlist b{display:block;margin-bottom:4px;font-weight:600}
+.mlist p{font-size:15px;margin:0;color:#d2d2e2}
+@media(max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.mlist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="method">
+  <div class="wrap mgrid">
+    <div>
+      <h2>How these numbers are counted</h2>
+      <p class="mute" style="margin-top:14px">Most results you see in this market are ad-platform screenshots. These are not.</p>
+    </div>
+    <div class="mlist">
+      <div><b>The store's numbers, not the ad dashboard's</b><p>Results are the brand's own Shopify sales or order log, against ad spend for the same dates.</p></div>
+      <div><b>Proof you can check</b><p>Every case shows the real screenshots. The full monthly tables sit under "See the full numbers".</p></div>
+      <div><b>Cash where it's known</b><p>Where courier data exists, the case shows what was actually collected after returns.</p></div>
+      <div><b>Brands kept private</b><p>Clients are described by category. Full dashboards on a call.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:28px}
+.svc div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.svc b{font-family:Sora,sans-serif;font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin-bottom:10px}
+.svc p{font-size:15px;color:#d2d2e2;flex:1}
+.svc .for{font-size:13px;color:var(--lilac);flex:0;margin:0}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="mute" style="margin-top:12px">I start from the business: positioning, offer, customer journey, store and break-even numbers. The ads come after that.</p>
+    <div class="svc">
+      <div><b>Consultation</b><p>A focused session on one decision: a launch, a budget, an offer or a stuck account.</p><p class="for">For brand owners and media buyers</p></div>
+      <div><b>Performance system audit</b><p>A full review of your performance system, from offer and creative to ads, store and numbers, with a complete action plan.</p><p class="for">For brands that want the plan first</p></div>
+      <div><b>Performance marketing</b><p>We run it together: ads execution, creative direction, finding gaps and growth opportunities, and direction for the website.</p><p class="for">For brands with an in-house team</p></div>
+      <div><b>Full execution</b><p>Ads, video content direction, design execution and website execution, handled end to end.</p><p class="for">For brands that want one owner</p></div>
+      <div><b>Shopify store building &amp; redesign</b><p>A new store or a redesign of yours, built around conversion: product pages, offers, checkout and speed.</p><p class="for">For brands whose store is the bottleneck</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta .box{background:#2a1f8f;background:linear-gradient(135deg,#2b2296,#16123f);border:1px solid #4a3fd1;border-radius:24px;padding:clamp(24px,4vw,56px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:center}
+.cta h2{font-size:clamp(28px,3.8vw,46px)}
+.cta p{color:#d9d4ff;margin-top:14px}
+.btn{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:14px 22px;background:#fff;color:#16123f;text-decoration:none;font-weight:600;border-radius:14px}
+.btn span{font-weight:500;color:#5b4dff}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+footer{font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:860px){.cta .box{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cta" id="contact">
+  <div class="wrap box">
+    <div>
+      <h2>Send me your store link</h2>
+      <p>Tell me what you sell, roughly what you spend on ads, and where it feels stuck. I'll reply with where I'd look first.</p>
+    </div>
+    <a class="btn" href="https://www.instagram.com/thatsbelal/">Message me on Instagram <span>@thatsbelal</span></a>
+  </div>
+</section>
+<footer class="band" style="padding-block:0 28px">
+  <div class="wrap"><span>Belal Mohamed · Marketing systems designer &amp; performance marketer · Egypt</span><span>Data: Shopify, Meta Ads Manager and client records, 2024–2026</span></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot"><button class="x" type="button" aria-label="Close">×</button><button class="pv" type="button" aria-label="Previous">←</button><img id="lbi" alt=""><p id="lbc"></p><button class="nx" type="button" aria-label="Next">→</button></div>
+<style>
+.lb{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:64px 16px 20px;background:rgba(5,5,10,.95);color:#fff}
+.lb.on{display:flex}
+.lb img{max-width:min(1100px,100%);max-height:78vh;height:auto;border-radius:10px;border:1px solid var(--line)}
+.lb p{margin:0;font-size:15px;text-align:center;color:#d2d2e2}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:48px;height:48px;border:1px solid #ffffff40;border-radius:50%;background:#0009;color:#fff;font:600 20px/1 Inter,sans-serif;cursor:pointer}
+.lb .x{top:12px;right:12px}
+.lb .pv{left:12px;top:50%}
+.lb .nx{right:12px;top:50%}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:16px}}
+</style>
+
+<script>
+{
+const K=n=>n>=1e6?(n/1e6).toFixed(n%1e5?2:1).replace(/\.?0+$/,'')+'M':n>=1e3?Math.round(n/1e3)+'K':String(n);
+const X=(s,p)=>p?(s/p).toFixed(1)+'×':'—';
+
+const db=[
+  ['Menswear & denim','scale-up',480001,'Jun',1900000,'Nov'],
+  ['Womenswear','rebuild',139350,'Mar',817116,'Jul'],
+  ['Fashion','launch',0,'Sep',977401,'Oct'],
+  ['Electronics','takeover',444564,'Sep',692480,'Oct'],
+  ['Shoe store','restructure',89850,'Oct',157624,'Nov'],
+  ['International streetwear','spring 2026',83500,'Mar',220100,'May']
+];
+const MAX=2e6,pc=v=>(v/MAX*100).toFixed(2)+'%';
+document.getElementById('db').innerHTML=db.map(([n,t,a,am,b,bm])=>`
+  <div class="dbrow">
+    <div class="lab"><strong>${n}</strong><span>${t} · ${am} → ${bm}</span></div>
+    <div class="trk" role="img" aria-label="${n}: ${a?K(a):'0'} in ${am} to ${K(b)} in ${bm}">
+      <div class="seg" style="left:${pc(a)};width:0" data-w="${pc(b-a)}"></div>
+      <div class="dot a" style="left:${pc(a)}"></div>
+      <div class="dot b" style="left:${pc(b)}"></div>
+    </div>
+    <div class="vals"><span>${am} ${a?K(a):'0'}</span><span class="to">${bm} ${K(b)}</span></div>
+  </div>`).join('');
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.seg').forEach(s=>s.style.width=s.dataset.w)));
+
+const ledger=(id,head,rows,max)=>{
+  document.getElementById(id).innerHTML=
+    `<div class="lrow h"><span>${head[0]}</span><span>${head[1]}</span><span class="r">${head[2]}</span><span class="r">${head[3]}</span><span class="r">${head[4]}</span></div>`+
+    rows.map(r=>`<div class="lrow${r.hl?' hl':''}">
+      <span class="m">${r.m}${r.note?`<small>${r.note}</small>`:''}</span>
+      <span><div class="bar${r.cls?' '+r.cls:''}" style="width:${Math.max(r.v/max*100,1.5).toFixed(1)}%"></div></span>
+      <span class="r">${r.vs??K(r.v)}</span><span class="r">${r.c3}</span><span class="r x">${r.c4}</span></div>`).join('');
+};
+
+const dum=[['Jun',480001,38709,'before','pre'],['Jul',578920,61098],['Aug',642736,71166],['Sep',900416,104984],['Oct',1200000,88129,'reset'],['Nov',1900000,150059,'Black Friday']];
+ledger('ldum',['Month','Store sales','Sales','Spend','Sales ÷ spend'],
+  dum.map(([m,v,s,note,cls])=>({m,v,note,cls,c3:K(s),c4:X(v,s),hl:m==='Oct'||m==='Nov'})),1950000);
+
+const rune=[['Mar',139350,1693,'before','pre'],['Apr',252010,14455,'1st month'],['May',263680,0,'ads off','off'],['Jun',450455,32601,'restart'],['Jul',817116,85428,'scale']];
+ledger('lrune',['Month','Store sales','Sales','Spend','Sales ÷ spend'],
+  rune.map(([m,v,s,note,cls])=>({m,v,note,cls,c3:s?K(s):'off',c4:m==='Mar'?'—':X(v,s),hl:m==='Jul'})),850000);
+
+const teen=[['Oct 5–11',153912,113,9462],['Oct 12–18',207495,144,19906],['Oct 19–25',249028,174,36939],['Oct 26–1',201505,146,32875]];
+ledger('lteen',['Week','Meta-credited sales','Sales','Orders','Spend'],
+  teen.map(([m,v,o,s])=>({m,v,c3:o,c4:K(s)})),260000);
+
+const rocket=[['Nov 1–20',1494,111,'13.5×','before','pre'],['Nov 21–30',10339,577,'17.9×','after restructure']];
+ledger('lrocket',['Period','Meta-credited sales per day','Sales','Spend','ROAS'],
+  rocket.map(([m,v,sp,r,note,cls])=>({m,v,note,cls,vs:v.toLocaleString('en-US'),c3:String(sp),c4:r,hl:m==='Nov 21–30'})),10800);
+
+const kie=[['Sep',444564,65661,'before','pre'],['Oct',692480,109818,'1st month']];
+ledger('lkie',['Month','Store sales','Sales','Spend','Sales ÷ spend'],
+  kie.map(([m,v,sp,note,cls])=>({m,v,note,cls,c3:K(sp),c4:X(v,sp),hl:m==='Oct'})),720000);
+
+ledger('lmod',['September','From reported to banked','EGP','Spend','Return'],[
+  {m:'Reported',note:'by Meta',v:230291,vs:'230,291',c3:'39.6K',c4:'5.8×',cls:'pre'},
+  {m:'Collected',note:'after returns',v:145784,vs:'145,784',c3:'39.6K',c4:'3.7×',hl:1},
+  {m:'Net profit',note:'25.6%',v:37354,vs:'37,354',c3:'',c4:'',hl:1}
+],240000);
+const mod=[['Apr',148824,11098],['May',6291,540],['Jun',107101,14376],['Jul',96530,15696],['Aug',170569,26527],['Sep',230291,39637]];
+ledger('lmodm',['Month','Meta-tracked revenue','Revenue','Spend','ROAS'],
+  mod.map(([m,v,s])=>({m,v,c3:K(s),c4:X(v,s),cls:m==='May'?'off':'',hl:m==='Sep'})),240000);
+
+const cur=[['S1','Nov 24',55900,47.8,'29%'],['S2','Dec 24',174100,23.7,'22%'],['S3','Feb 25',37100,7.4,'24%'],['S4','Mar 25',27300,10.5,'27%'],['S5','Mar 25',18500,0,'24%'],['S6','Mar 25',22850,0,'38%'],['S7','Apr 25',94600,13.5,'45%'],['S8','Apr–Jun 25',78000,10.8,'29%'],['S9','Oct 25',17100,5.7,'12%'],['S10','Nov 25',87500,18.6,'16%'],['S11','Mar 26',43850,9.7,'17%'],['S12','Mar 26',39350,71.5,'37%'],['S13','Apr 26',136000,13.2,'35%*'],['S14','May 26',220100,6.9,'46%*']];
+ledger('lcur',['Shipment','Revenue per shipment','EGP','Return','Net'],
+  cur.map(([m,note,v,x,n])=>({m,note,v,cls:x?'':'off',c3:x?x.toFixed(1)+'×':'—',c4:n,hl:m==='S13'||m==='S14'})),230000);
+
+const DAYS=[
+ ['day-dum-1130',203662,'30 Nov 2026','Menswear & denim',186,13654,'Black Friday close'],
+ ['day-dum-1114',126997,'14 Nov 2026','Menswear & denim',112,4207,''],
+ ['day-dum-1031',101698,'31 Oct 2026','Menswear & denim',75,3768,''],
+ ['day-teen-1018',57481,'18 Oct 2026','Fashion · launch month',41,4018,''],
+ ['day-kie-1013',53190,'13 Oct 2026','Electronics',8,3399,'high-ticket'],
+ ['day-rune-0613',50470,'13 Jun 2026','Womenswear',48,1720,'restart month']
+];
+document.getElementById('dayg').innerHTML=DAYS.map(([f,v,d,b,o,sp,n],i)=>`<div class="day">
+  <button class="sh shot" type="button" data-s="days" data-i="${i}" aria-label="Enlarge the ${d} Shopify screenshot"><img src="shots/${f}.jpg" alt="Shopify sales, ${d}" loading="lazy" width="900" height="640"></button>
+  <div class="amt"><small>EGP</small>${v.toLocaleString('en-US')}</div>
+  <div class="w">in one day · ${d}</div>
+  <div class="meta"><span class="k">~${(v/sp).toFixed(0)}× ad spend</span><span>${o} orders</span></div>
+  <div class="who">${b}${n?' · '+n:''}</div>
+</div>`).join('');
+
+const SH={
+ web:[['web-old-home','Home page, before',''],['web-new-home','Home page, after',''],['web-old-pdp','Product page, before',''],['web-new-pdp','Product page, after','']],
+ days:DAYS.map(([f,v,d,b,o])=>[f,d,'EGP '+v.toLocaleString('en-US')+' · '+o+' orders']),
+ dum:[['dum-jun','June','before'],['dum-jul','July','scale begins'],['dum-aug','August',''],['dum-sep','September',''],['dum-oct','October','efficiency reset'],['dum-nov','November','Black Friday month'],['dum-jul-dec','1 July – 6 December','total: 5.5M · 5,126 orders'],['dum-dec6','6 December','an ordinary day: 61,925 · 47 orders']],
+ rune:[['rune-mar','March','before ads'],['rune-apr','April','first month of ads'],['rune-may','May','ads paused'],['rune-jun','June','restart'],['rune-jul','July','scale: 817,116'],['rune-jun-nov','June – November','total: 3M · 2,697 orders']],
+ teen:[['teen-sep','September','before launch: zero sales'],['teen-oct','October','launch month: 977,401 · 699 orders']],
+ rocket:[['rocket-oct','October','Shopify, month one: 89,850 gross · 43 orders'],['rocket-nov','November','Shopify, month two: 157,624 gross · 82 orders'],['rocket-ads-21-30','Ads Manager, 21–30 Nov','after the restructure: 17.9×',1],['rocket-ads-nov','Ads Manager, November','full month: 16.7×',1]],
+ kie:[['kie-sep','September','before I took over: 444,564 · 88 orders'],['kie-oct','October','first month: 692,480 · 131 orders']]
+};
+for(const k in SH){
+  if(!document.getElementById('s-'+k))continue;
+  document.getElementById('s-'+k).innerHTML=SH[k].map(([f,m,n,w],i)=>`<figure><button class="sh" type="button" data-s="${k}" data-i="${i}" aria-label="Enlarge ${m} screenshot"><img src="shots/${f}.jpg" alt="Screenshot, ${m}" loading="lazy" width="900" height="640"${w?' class="w"':''}></button><figcaption><b>${m}</b>${n?' · '+n:''}</figcaption></figure>`).join('');
+}
+const step=(k,d)=>{const st=document.getElementById('s-'+k);const f=st.querySelector('figure');st.scrollBy({left:d*((f?f.offsetWidth:300)+14),behavior:'smooth'})};
+document.querySelectorAll('.rb button').forEach(b=>b.addEventListener('click',()=>step(b.dataset.s,+b.dataset.d)));
+document.querySelectorAll('.strip').forEach(st=>st.addEventListener('keydown',e=>{const k=st.id.slice(2);if(e.key==='ArrowRight'){e.preventDefault();step(k,1)}if(e.key==='ArrowLeft'){e.preventDefault();step(k,-1)}}));
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+let cs=null,ci=0,last=null;
+const show=()=>{const[f,m,n]=SH[cs][ci];lbi.src='shots/'+f+'.jpg';lbi.alt='Screenshot, '+m;lbc.textContent=m+(n?' · '+n:'')+'  ('+(ci+1)+' of '+SH[cs].length+')'};
+const open=(k,i,el)=>{cs=k;ci=i;last=el;show();lb.classList.add('on');lb.querySelector('.x').focus()};
+const close=()=>{lb.classList.remove('on');if(last)last.focus()};
+const mv=d=>{ci=(ci+d+SH[cs].length)%SH[cs].length;show()};
+document.querySelectorAll('.sh').forEach(b=>b.addEventListener('click',()=>open(b.dataset.s,+b.dataset.i,b)));
+lb.querySelector('.x').addEventListener('click',close);
+lb.querySelector('.pv').addEventListener('click',()=>mv(-1));
+lb.querySelector('.nx').addEventListener('click',()=>mv(1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')mv(1);if(e.key==='ArrowLeft')mv(-1)});
+}
+</script>
+</body>
+</html>
